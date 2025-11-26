@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!-- 1등 보여주는 곳 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:background="#DDDDDD"
+        android:padding="10dp"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:text="최다 득표 그림"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvTop"
+            android:text="제목"
+            android:textSize="18sp"
+            android:textColor="#0000FF"
+            android:layout_marginTop="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <ImageView
+            android:id="@+id/ivTop"
+            android:src="@drawable/pic1"
+            android:scaleType="fitCenter"
+            android:layout_marginTop="5dp"
+            android:layout_width="150dp"
+            android:layout_height="150dp"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="0">
+            <!-- 목록 9개 -->
+            <TableRow> <TextView android:id="@+id/tv1" android:text="1" /> <RatingBar android:id="@+id/rbar1" style="?android:attr/ratingBarStyleSmall" /> </TableRow>
+            <TableRow> <TextView android:id="@+id/tv2" android:text="2" /> <RatingBar android:id="@+id/rbar2" style="?android:attr/ratingBarStyleSmall" /> </TableRow>
+            <TableRow> <TextView android:id="@+id/tv3" android:text="3" /> <RatingBar android:id="@+id/rbar3" style="?android:attr/ratingBarStyleSmall" /> </TableRow>
+            <TableRow> <TextView android:id="@+id/tv4" android:text="4" /> <RatingBar android:id="@+id/rbar4" style="?android:attr/ratingBarStyleSmall" /> </TableRow>
+            <TableRow> <TextView android:id="@+id/tv5" android:text="5" /> <RatingBar android:id="@+id/rbar5" style="?android:attr/ratingBarStyleSmall" /> </TableRow>
+            <TableRow> <TextView android:id="@+id/tv6" android:text="6" /> <RatingBar android:id="@+id/rbar6" style="?android:attr/ratingBarStyleSmall" /> </TableRow>
+            <TableRow> <TextView android:id="@+id/tv7" android:text="7" /> <RatingBar android:id="@+id/rbar7" style="?android:attr/ratingBarStyleSmall" /> </TableRow>
+            <TableRow> <TextView android:id="@+id/tv8" android:text="8" /> <RatingBar android:id="@+id/rbar8" style="?android:attr/ratingBarStyleSmall" /> </TableRow>
+            <TableRow> <TextView android:id="@+id/tv9" android:text="9" /> <RatingBar android:id="@+id/rbar9" style="?android:attr/ratingBarStyleSmall" /> </TableRow>
+        </TableLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnReturn"
+        android:text="돌아가기"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
